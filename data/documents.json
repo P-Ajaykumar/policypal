@@ -1,0 +1,14 @@
+{
+ "rbi_kyc.pdf": {"title": "Master Direction - KYC, 2016 (updated to 14 Aug 2025)", "status": "superseded",
+   "note": "RBI replaced this with new entity-wise KYC Directions on 28 November 2025.",
+   "source": "https://taxguru.in/rbi/rbi-replaces-2016-kyc-rules-2025-framework.html"},
+ "rbi_credit_debit_cards.pdf": {"title": "FAQs on Credit and Debit Card Directions, 2022", "status": "unverified",
+   "note": "These FAQs refer to the 2022 Direction. Current status not confirmed; check rbi.org.in.",
+   "source": "https://www.rbi.org.in"},
+ "rbi_ombudsman.pdf": {"title": "Integrated Ombudsman Scheme, 2021 (notification)", "status": "superseded",
+   "note": "Replaced by the Integrated Ombudsman Scheme, 2026 from 1 July 2026.",
+   "source": "https://rbidocs.rbi.org.in/rdocs/content/pdfs/SCHEME16012026_A.pdf"},
+ "ombudsman_2026_notes.txt": {"title": "Notes on the Integrated Ombudsman Scheme, 2026 (summary, not official text)",
+   "status": "summary", "note": "A short summary written for this project. Verify in the official scheme.",
+   "source": "https://rbidocs.rbi.org.in/rdocs/content/pdfs/SCHEME16012026_A.pdf"}
+}

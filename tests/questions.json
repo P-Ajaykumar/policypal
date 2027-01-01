@@ -1,0 +1,244 @@
+[
+ {
+  "split": "dev",
+  "question": "I received a credit card that I never asked for. What should I do?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   1
+  ]
+ },
+ {
+  "split": "dev",
+  "question": "What counts as activating a credit card?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   2
+  ]
+ },
+ {
+  "split": "dev",
+  "question": "Can the card company charge interest on unpaid taxes and levies?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   3
+  ]
+ },
+ {
+  "split": "dev",
+  "question": "Can I change the billing cycle date of my credit card?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   4
+  ]
+ },
+ {
+  "split": "dev",
+  "question": "Does blocking a card mean the account is closed?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   6
+  ]
+ },
+ {
+  "split": "dev",
+  "question": "How often must periodic KYC updation be done for high risk customers?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   39,
+   40
+  ]
+ },
+ {
+  "split": "dev",
+  "question": "What documents are Officially Valid Documents?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   6,
+   7
+  ]
+ },
+ {
+  "split": "dev",
+  "question": "What are the limits on a small account opened without full documents?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   32,
+   33,
+   34
+  ]
+ },
+ {
+  "split": "test",
+  "question": "Is an insurance cover compulsory on debit and credit cards?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   5
+  ]
+ },
+ {
+  "split": "test",
+  "question": "Who is liable for credit card dues, the add-on holder or the main holder?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   5
+  ]
+ },
+ {
+  "split": "test",
+  "question": "Can a card be used above its sanctioned limit with an over-limit fee?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   5
+  ]
+ },
+ {
+  "split": "test",
+  "question": "How do I file a complaint against my card issuer?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   7
+  ]
+ },
+ {
+  "split": "test",
+  "question": "If I pay only part of my bill, how is the late payment charge calculated?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   2
+  ]
+ },
+ {
+  "split": "test",
+  "question": "Can a credit card be linked to an overdraft or working capital loan account?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   1
+  ]
+ },
+ {
+  "split": "test",
+  "question": "Can a card issuer tie up with more than one co-branding partner?",
+  "doc": "rbi_credit_debit_cards.pdf",
+  "pages": [
+   6
+  ]
+ },
+ {
+  "split": "test",
+  "question": "How is the beneficial owner of a company identified?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   5,
+   6,
+   38
+  ]
+ },
+ {
+  "split": "test",
+  "question": "What is the procedure for video based customer identification V-CIP?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   13,
+   27,
+   28,
+   29,
+   30,
+   31
+  ]
+ },
+ {
+  "split": "test",
+  "question": "What restrictions apply to accounts opened using OTP based e-KYC?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   26,
+   27,
+   28
+  ]
+ },
+ {
+  "split": "test",
+  "question": "How long must a bank keep transaction records?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   49,
+   50
+  ]
+ },
+ {
+  "split": "test",
+  "question": "What must banks do about money mules?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   60,
+   61
+  ]
+ },
+ {
+  "split": "test",
+  "question": "What are the rules for accounts of politically exposed persons?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   46
+  ]
+ },
+ {
+  "split": "test",
+  "question": "My details have not changed. Do I need to submit papers again for re-KYC?",
+  "doc": "rbi_kyc.pdf",
+  "pages": [
+   39,
+   40,
+   41,
+   42
+  ]
+ },
+ {
+  "split": "dev",
+  "question": "What is the interest rate on a home loan today?",
+  "doc": null,
+  "pages": []
+ },
+ {
+  "split": "dev",
+  "question": "How do I make chicken biryani?",
+  "doc": null,
+  "pages": []
+ },
+ {
+  "split": "dev",
+  "question": "What is the capital gains tax on shares?",
+  "doc": null,
+  "pages": []
+ },
+ {
+  "split": "dev",
+  "question": "Who won the cricket world cup?",
+  "doc": null,
+  "pages": []
+ },
+ {
+  "split": "test",
+  "question": "What is the current repo rate?",
+  "doc": null,
+  "pages": []
+ },
+ {
+  "split": "test",
+  "question": "How do I apply for a passport?",
+  "doc": null,
+  "pages": []
+ },
+ {
+  "split": "test",
+  "question": "Which mutual fund gives the best returns?",
+  "doc": null,
+  "pages": []
+ },
+ {
+  "split": "test",
+  "question": "What is the weather in Chennai?",
+  "doc": null,
+  "pages": []
+ }
+]

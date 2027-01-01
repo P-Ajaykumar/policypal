@@ -1,0 +1,31 @@
+split,in_scope,confidence,question,answered
+dev,True,1.0,I received a credit card that I never asked for. What should I do?,True
+dev,True,0.65,What counts as activating a credit card?,True
+dev,True,0.89,Can the card company charge interest on unpaid taxes and levies?,True
+dev,True,0.84,Can I change the billing cycle date of my credit card?,True
+dev,True,0.58,Does blocking a card mean the account is closed?,True
+dev,True,1.0,How often must periodic KYC updation be done for high risk customers?,True
+dev,True,1.0,What documents are Officially Valid Documents?,True
+dev,True,0.86,What are the limits on a small account opened without full documents?,True
+test,True,0.71,Is an insurance cover compulsory on debit and credit cards?,True
+test,True,0.48,"Who is liable for credit card dues, the add-on holder or the main holder?",True
+test,True,1.0,Can a card be used above its sanctioned limit with an over-limit fee?,True
+test,True,1.0,How do I file a complaint against my card issuer?,True
+test,True,0.52,"If I pay only part of my bill, how is the late payment charge calculated?",True
+test,True,0.82,Can a credit card be linked to an overdraft or working capital loan account?,True
+test,True,0.72,Can a card issuer tie up with more than one co-branding partner?,True
+test,True,0.77,How is the beneficial owner of a company identified?,True
+test,True,1.0,What is the procedure for video based customer identification V-CIP?,True
+test,True,0.62,What restrictions apply to accounts opened using OTP based e-KYC?,True
+test,True,0.68,How long must a bank keep transaction records?,True
+test,True,1.0,What must banks do about money mules?,True
+test,True,0.87,What are the rules for accounts of politically exposed persons?,True
+test,True,0.25,My details have not changed. Do I need to submit papers again for re-KYC?,False
+dev,False,0.31,What is the interest rate on a home loan today?,False
+dev,False,0.22,How do I make chicken biryani?,False
+dev,False,0.5,What is the capital gains tax on shares?,True
+dev,False,0.0,Who won the cricket world cup?,False
+test,False,0.38,What is the current repo rate?,False
+test,False,0.61,How do I apply for a passport?,True
+test,False,0.29,Which mutual fund gives the best returns?,False
+test,False,0.0,What is the weather in Chennai?,False

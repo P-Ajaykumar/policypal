@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PolicyPal</title>
+<style>body{font:16px/1.5 system-ui;max-width:760px;margin:auto;padding:16px}input{width:75%;padding:8px}button{padding:8px 16px}
+.warn{background:#fff3cd;color:#000;padding:8px;margin:8px 0}details{margin:6px 0}</style>
+<h1>PolicyPal</h1><p>Ask about RBI card, KYC and ombudsman rules. Check official sources before acting.</p>
+<form id="f"><input id="q" placeholder="How do I complain about my card issuer?" required><button>Ask</button></form><div id="out"></div>
+<script>
+const el=(t,x,c)=>{const e=document.createElement(t);e.textContent=x;if(c)e.className=c;return e};
+f.onsubmit=async ev=>{ev.preventDefault();out.replaceChildren(el('p','Searching...'));
+const r=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q.value})});
+if(!r.ok){out.replaceChildren(el('p','Please enter a question of 3 to 500 characters.'));return}
+const d=await r.json();out.replaceChildren(...d.warnings.map(w=>el('div',w,'warn')),el('p',d.answer));
+d.sources.forEach(s=>{const x=document.createElement('details');x.append(el('summary',`[${s.ref}] ${s.title}, page ${s.page} (${s.status})`),el('p',s.text));out.append(x)})};
+</script>

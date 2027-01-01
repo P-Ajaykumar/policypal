@@ -1,0 +1,9 @@
+method,split,questions,hit@1,hit@5,mrr
+tfidf,dev,8,0.625,1.0,0.733
+bm25,dev,8,0.75,1.0,0.817
+lsa,dev,8,0.5,0.875,0.656
+hybrid,dev,8,0.625,0.875,0.719
+tfidf,test,14,0.714,0.929,0.804
+bm25,test,14,0.786,0.929,0.845
+lsa,test,14,0.786,0.929,0.839
+hybrid,test,14,0.786,0.929,0.845
